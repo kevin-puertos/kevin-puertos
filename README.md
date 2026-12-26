@@ -27,7 +27,7 @@ Actualmente estoy enfocado en fortalecer mis conocimientos en Java y Spring Boot
 - Maven
 - Postman
 
-**Frontend**
+**Frontend - Básico**
 - HTML
 - CSS
 - JavaScript
