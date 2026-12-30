@@ -1,4 +1,4 @@
-# ¡Hola! Soy un desarrollador Backend Java 👋
+# ¡Hola! Soy un estudiante y desarrollador Backend Java👋
 
 Me interesa el desarrollo de software, especialmente la construcción de aplicaciones backend y APIs REST.
 
